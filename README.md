@@ -19,12 +19,6 @@ This service allows clients to:
 
 - Java 17
 - Spring Boot
-- Spring Web
-- Spring Data JPA
-- Spring Validation
-- Lombok
-- H2 Database
-- JUnit 5 + Mockito for unit tests
 
 ## Business Rules
 
